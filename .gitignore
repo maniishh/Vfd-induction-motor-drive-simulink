@@ -1,0 +1,7 @@
+# MATLAB temporary and generated files
+*.asv
+*.m~
+*.slxc
+*.autosave
+slprj/
+codegen/
